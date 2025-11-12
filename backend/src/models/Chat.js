@@ -44,6 +44,7 @@ const messageSchema = new mongoose.Schema(
         message: "Citations must be an array of objects.",
       },
     },
+    questionIndex : Number,
     timestamp: {
       type: Date,
       default: Date.now,
