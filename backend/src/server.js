@@ -42,7 +42,7 @@ app.use(notFound);
 app.use(errorHandler);
 
 // --- Start Server ---
-const PORT = 4000;
+const PORT = process.env.PORT;
 app.listen(PORT, () => {
   console.log(`Server running in ${process.env.NODE_ENV} mode on port ${PORT}`);
 });
